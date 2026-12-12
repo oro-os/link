@@ -7097,6 +7097,12 @@
 		(uuid "2501c65e-9813-437b-814d-4d83fe2dca41")
 	)
 	(junction
+		(at 463.55 270.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2f426324-7956-4f6e-9d84-6a4cf922a251")
+	)
+	(junction
 		(at 104.14 133.35)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7113,12 +7119,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4218abd4-c5ae-4926-8a7d-b66d59d12664")
-	)
-	(junction
-		(at 434.34 270.51)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "446c70e8-866b-4d65-8e10-ac20686998c2")
 	)
 	(junction
 		(at 334.01 125.73)
@@ -7163,10 +7163,10 @@
 		(uuid "8ce82d91-7d3a-4592-86d9-9359d7c8ff06")
 	)
 	(junction
-		(at 463.55 270.51)
+		(at 434.34 270.51)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a08d59b2-9b81-4d40-aa8d-e27873041be9")
+		(uuid "9cfdd156-41fd-48f0-9a19-e1c426af0b90")
 	)
 	(junction
 		(at 436.88 186.69)
@@ -7542,7 +7542,7 @@
 	)
 	(wire
 		(pts
-			(xy 463.55 270.51) (xy 474.98 270.51)
+			(xy 463.55 270.51) (xy 468.63 270.51)
 		)
 		(stroke
 			(width 0)
@@ -7592,6 +7592,16 @@
 	)
 	(wire
 		(pts
+			(xy 207.01 123.19) (xy 218.44 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f8b2b34-46ad-4519-aa84-78b87b461fe9")
+	)
+	(wire
+		(pts
 			(xy 455.93 125.73) (xy 455.93 128.27)
 		)
 		(stroke
@@ -7609,6 +7619,16 @@
 			(type default)
 		)
 		(uuid "215a770b-cfc2-45d9-8e4b-c521bcbab762")
+	)
+	(wire
+		(pts
+			(xy 461.01 273.05) (xy 467.36 273.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22e7d5b9-07a4-41fb-991e-e4b2e235d599")
 	)
 	(wire
 		(pts
@@ -7659,16 +7679,6 @@
 			(type default)
 		)
 		(uuid "26f84d3a-34e5-4edd-8927-9e1f6f321387")
-	)
-	(wire
-		(pts
-			(xy 218.44 123.19) (xy 207.01 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "285cc694-e79a-4b3a-b328-7389539164e5")
 	)
 	(wire
 		(pts
@@ -7892,7 +7902,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 195.58) (xy 201.93 195.58)
+			(xy 238.76 195.58) (xy 250.19 195.58)
 		)
 		(stroke
 			(width 0)
@@ -8242,6 +8252,16 @@
 	)
 	(wire
 		(pts
+			(xy 461.01 270.51) (xy 463.55 270.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fa22c89-371c-4942-a24b-ec3ba521a5bb")
+	)
+	(wire
+		(pts
 			(xy 332.74 213.36) (xy 330.2 213.36)
 		)
 		(stroke
@@ -8509,16 +8529,6 @@
 			(type default)
 		)
 		(uuid "82854ed2-05d9-47d1-8573-6614bd76b99e")
-	)
-	(wire
-		(pts
-			(xy 461.01 273.05) (xy 467.36 273.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "83a53b28-dc20-4620-8f19-eb03959b709c")
 	)
 	(wire
 		(pts
@@ -8922,23 +8932,13 @@
 	)
 	(wire
 		(pts
-			(xy 463.55 265.43) (xy 463.55 270.51)
+			(xy 463.55 266.7) (xy 463.55 270.51)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "b8ac22b4-75c1-43ad-b36f-136d64e725b4")
-	)
-	(wire
-		(pts
-			(xy 461.01 270.51) (xy 463.55 270.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b9c79fc3-0f43-4b0b-a6f9-aa7ca030328c")
 	)
 	(wire
 		(pts
@@ -9252,7 +9252,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 195.58) (xy 250.19 195.58)
+			(xy 213.36 195.58) (xy 201.93 195.58)
 		)
 		(stroke
 			(width 0)
@@ -9402,7 +9402,7 @@
 	)
 	(wire
 		(pts
-			(xy 434.34 270.51) (xy 425.45 270.51)
+			(xy 434.34 270.51) (xy 419.1 270.51)
 		)
 		(stroke
 			(width 0)
@@ -9671,7 +9671,7 @@
 		(uuid "4eed1955-d29d-4432-80aa-215ec3ab3a58")
 	)
 	(label "DGT_SW"
-		(at 425.45 270.51 0)
+		(at 419.1 270.51 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10016,7 +10016,7 @@
 	)
 	(hierarchical_label "+5V_DGT"
 		(shape output)
-		(at 474.98 270.51 0)
+		(at 468.63 270.51 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10483,7 +10483,8 @@
 	)
 	(symbol
 		(lib_id "Oro:OP_0002G")
-		(at 213.36 195.58 0)
+		(at 238.76 195.58 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10491,7 +10492,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "084a1661-483d-40bf-830d-e7837a25c87a")
 		(property "Reference" "R49"
 			(at 226.06 188.3461 0)
@@ -10514,7 +10514,7 @@
 			)
 		)
 		(property "Footprint" "Oro:OP_0002G"
-			(at 213.36 195.58 0)
+			(at 238.76 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10526,7 +10526,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/30332/wskw0612.pdf"
-			(at 213.36 195.58 0)
+			(at 238.76 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10538,7 +10538,7 @@
 			)
 		)
 		(property "Description" "2 mOhms ±1% 1W Chip Resistor Wide 1206 (3216 Metric), 0612 Anti-Sulfur, Automotive AEC-Q200, Current Sense, Moisture Resistant, Pulse Withstanding Metal Element"
-			(at 213.36 195.58 0)
+			(at 238.76 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10549,7 +10549,7 @@
 			)
 		)
 		(property "Mouser ID" "71-WSKW06122L000FEA"
-			(at 213.36 198.58 0)
+			(at 238.76 198.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10561,7 +10561,7 @@
 			)
 		)
 		(property "Description_1" "WSKW0612 .002 1% EA e3"
-			(at 213.36 198.58 0)
+			(at 238.76 198.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10573,7 +10573,7 @@
 			)
 		)
 		(property "Mfr. Name" "Vishay"
-			(at 213.36 198.58 0)
+			(at 238.76 198.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10585,7 +10585,7 @@
 			)
 		)
 		(property "Mouser URL" "null"
-			(at 213.36 198.58 0)
+			(at 238.76 198.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10597,7 +10597,7 @@
 			)
 		)
 		(property "DigiKey ID" "541-WSKW06122L000FEACT-ND"
-			(at 213.36 198.58 0)
+			(at 238.76 198.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10609,7 +10609,7 @@
 			)
 		)
 		(property "Mfr. Number" "WSKW06122L000FEA"
-			(at 213.36 198.58 0)
+			(at 238.76 198.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10621,7 +10621,7 @@
 			)
 		)
 		(property "Arrow ID" "WSKW06122L000FEA"
-			(at 213.36 198.58 0)
+			(at 238.76 198.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10633,7 +10633,7 @@
 			)
 		)
 		(property "Oro ID" "OP:0002G"
-			(at 213.36 195.58 0)
+			(at 238.76 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10645,7 +10645,7 @@
 			)
 		)
 		(property "Manufacturer" "Vishay Dale"
-			(at 213.36 195.58 0)
+			(at 238.76 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10657,7 +10657,7 @@
 			)
 		)
 		(property "Arrow P/N" "WSKW06122L000FEA"
-			(at 213.36 195.58 0)
+			(at 238.76 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10669,7 +10669,7 @@
 			)
 		)
 		(property "Digi-Key P/N" "541-WSKW06122L000FEACT-ND, 541-WSKW06122L000FEADKR-ND, 541-WSKW06122L000FEATR-ND"
-			(at 213.36 195.58 0)
+			(at 238.76 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10681,7 +10681,7 @@
 			)
 		)
 		(property "Farnell P/N" "WSKW06122L000FEA"
-			(at 213.36 195.58 0)
+			(at 238.76 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10693,7 +10693,7 @@
 			)
 		)
 		(property "Mouser P/N" "71-WSKW06122L000FEA"
-			(at 213.36 195.58 0)
+			(at 238.76 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10967,7 +10967,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 463.55 265.43 0)
+		(at 463.55 266.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -10977,7 +10977,7 @@
 		(dnp no)
 		(uuid "1169cad5-c501-4257-b17d-4bc307ef92bc")
 		(property "Reference" "TP27"
-			(at 464.82 265.43 0)
+			(at 464.82 266.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10988,7 +10988,7 @@
 			)
 		)
 		(property "Value" "5V_DGT"
-			(at 471.17 265.43 0)
+			(at 471.17 266.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10999,7 +10999,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_2.0x2.0mm"
-			(at 458.47 265.43 0)
+			(at 458.47 266.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11010,7 +11010,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 458.47 265.43 0)
+			(at 458.47 266.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11021,7 +11021,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 463.55 265.43 0)
+			(at 463.55 266.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14259,7 +14259,8 @@
 	)
 	(symbol
 		(lib_id "Oro:OP_0002G")
-		(at 435.61 270.51 0)
+		(at 461.01 270.51 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14267,7 +14268,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "7558d634-d5b4-4df5-bb8b-6c20a61ef4e1")
 		(property "Reference" "R55"
 			(at 448.31 263.2761 0)
@@ -14290,7 +14290,7 @@
 			)
 		)
 		(property "Footprint" "Oro:OP_0002G"
-			(at 435.61 270.51 0)
+			(at 461.01 270.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14302,7 +14302,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/30332/wskw0612.pdf"
-			(at 435.61 270.51 0)
+			(at 461.01 270.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14314,7 +14314,7 @@
 			)
 		)
 		(property "Description" "2 mOhms ±1% 1W Chip Resistor Wide 1206 (3216 Metric), 0612 Anti-Sulfur, Automotive AEC-Q200, Current Sense, Moisture Resistant, Pulse Withstanding Metal Element"
-			(at 435.61 270.51 0)
+			(at 461.01 270.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14325,7 +14325,7 @@
 			)
 		)
 		(property "Mouser ID" "71-WSKW06122L000FEA"
-			(at 435.61 273.51 0)
+			(at 461.01 273.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14337,7 +14337,7 @@
 			)
 		)
 		(property "Description_1" "WSKW0612 .002 1% EA e3"
-			(at 435.61 273.51 0)
+			(at 461.01 273.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14349,7 +14349,7 @@
 			)
 		)
 		(property "Mfr. Name" "Vishay"
-			(at 435.61 273.51 0)
+			(at 461.01 273.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14361,7 +14361,7 @@
 			)
 		)
 		(property "Mouser URL" "null"
-			(at 435.61 273.51 0)
+			(at 461.01 273.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14373,7 +14373,7 @@
 			)
 		)
 		(property "DigiKey ID" "541-WSKW06122L000FEACT-ND"
-			(at 435.61 273.51 0)
+			(at 461.01 273.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14385,7 +14385,7 @@
 			)
 		)
 		(property "Mfr. Number" "WSKW06122L000FEA"
-			(at 435.61 273.51 0)
+			(at 461.01 273.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14397,7 +14397,7 @@
 			)
 		)
 		(property "Arrow ID" "WSKW06122L000FEA"
-			(at 435.61 273.51 0)
+			(at 461.01 273.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14409,7 +14409,7 @@
 			)
 		)
 		(property "Oro ID" "OP:0002G"
-			(at 435.61 270.51 0)
+			(at 461.01 270.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14421,7 +14421,7 @@
 			)
 		)
 		(property "Manufacturer" "Vishay Dale"
-			(at 435.61 270.51 0)
+			(at 461.01 270.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14433,7 +14433,7 @@
 			)
 		)
 		(property "Arrow P/N" "WSKW06122L000FEA"
-			(at 435.61 270.51 0)
+			(at 461.01 270.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14445,7 +14445,7 @@
 			)
 		)
 		(property "Digi-Key P/N" "541-WSKW06122L000FEACT-ND, 541-WSKW06122L000FEADKR-ND, 541-WSKW06122L000FEATR-ND"
-			(at 435.61 270.51 0)
+			(at 461.01 270.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14457,7 +14457,7 @@
 			)
 		)
 		(property "Farnell P/N" "WSKW06122L000FEA"
-			(at 435.61 270.51 0)
+			(at 461.01 270.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14469,7 +14469,7 @@
 			)
 		)
 		(property "Mouser P/N" "71-WSKW06122L000FEA"
-			(at 435.61 270.51 0)
+			(at 461.01 270.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14582,7 +14582,8 @@
 	)
 	(symbol
 		(lib_id "Oro:OP_0002G")
-		(at 218.44 123.19 0)
+		(at 243.84 123.19 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14590,7 +14591,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "7d0c2cad-672c-4ded-bbeb-b7ab0a833ba3")
 		(property "Reference" "R50"
 			(at 231.14 115.9561 0)
@@ -14613,7 +14613,7 @@
 			)
 		)
 		(property "Footprint" "Oro:OP_0002G"
-			(at 218.44 123.19 0)
+			(at 243.84 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14625,7 +14625,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/30332/wskw0612.pdf"
-			(at 218.44 123.19 0)
+			(at 243.84 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14637,7 +14637,7 @@
 			)
 		)
 		(property "Description" "2 mOhms ±1% 1W Chip Resistor Wide 1206 (3216 Metric), 0612 Anti-Sulfur, Automotive AEC-Q200, Current Sense, Moisture Resistant, Pulse Withstanding Metal Element"
-			(at 218.44 123.19 0)
+			(at 243.84 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14648,7 +14648,7 @@
 			)
 		)
 		(property "Mouser ID" "71-WSKW06122L000FEA"
-			(at 218.44 126.19 0)
+			(at 243.84 126.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14660,7 +14660,7 @@
 			)
 		)
 		(property "Description_1" "WSKW0612 .002 1% EA e3"
-			(at 218.44 126.19 0)
+			(at 243.84 126.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14672,7 +14672,7 @@
 			)
 		)
 		(property "Mfr. Name" "Vishay"
-			(at 218.44 126.19 0)
+			(at 243.84 126.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14684,7 +14684,7 @@
 			)
 		)
 		(property "Mouser URL" "null"
-			(at 218.44 126.19 0)
+			(at 243.84 126.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14696,7 +14696,7 @@
 			)
 		)
 		(property "DigiKey ID" "541-WSKW06122L000FEACT-ND"
-			(at 218.44 126.19 0)
+			(at 243.84 126.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14708,7 +14708,7 @@
 			)
 		)
 		(property "Mfr. Number" "WSKW06122L000FEA"
-			(at 218.44 126.19 0)
+			(at 243.84 126.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14720,7 +14720,7 @@
 			)
 		)
 		(property "Arrow ID" "WSKW06122L000FEA"
-			(at 218.44 126.19 0)
+			(at 243.84 126.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14732,7 +14732,7 @@
 			)
 		)
 		(property "Oro ID" "OP:0002G"
-			(at 218.44 123.19 0)
+			(at 243.84 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14744,7 +14744,7 @@
 			)
 		)
 		(property "Manufacturer" "Vishay Dale"
-			(at 218.44 123.19 0)
+			(at 243.84 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14756,7 +14756,7 @@
 			)
 		)
 		(property "Arrow P/N" "WSKW06122L000FEA"
-			(at 218.44 123.19 0)
+			(at 243.84 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14768,7 +14768,7 @@
 			)
 		)
 		(property "Digi-Key P/N" "541-WSKW06122L000FEACT-ND, 541-WSKW06122L000FEADKR-ND, 541-WSKW06122L000FEATR-ND"
-			(at 218.44 123.19 0)
+			(at 243.84 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14780,7 +14780,7 @@
 			)
 		)
 		(property "Farnell P/N" "WSKW06122L000FEA"
-			(at 218.44 123.19 0)
+			(at 243.84 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14792,7 +14792,7 @@
 			)
 		)
 		(property "Mouser P/N" "71-WSKW06122L000FEA"
-			(at 218.44 123.19 0)
+			(at 243.84 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
