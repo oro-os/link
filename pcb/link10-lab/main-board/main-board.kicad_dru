@@ -1,0 +1,4 @@
+(version 1)
+(rule "U2 pin pitch"
+  (constraint clearance (min 0.2mm))
+  (condition "A.memberOfFootprint('U2') && B.memberOfFootprint('U2')"))
