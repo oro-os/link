@@ -2,3 +2,6 @@
 (rule "U2 pin pitch"
   (constraint clearance (min 0.2mm))
   (condition "A.memberOfFootprint('U2') && B.memberOfFootprint('U2')"))
+(rule "U17 pin pitch"
+  (constraint clearance (min 0.19mm))
+  (condition "A.memberOfFootprint('U17') && B.memberOfFootprint('U17')"))
